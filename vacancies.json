@@ -1,0 +1,27 @@
+[
+  {
+    "company_name": "Ozon",
+    "grade": "SeniorBackendDeveloper",
+    "salary": 400000
+  },
+  {
+    "company_name": "TBank",
+    "grade": "GoDeveloper",
+    "salary": 300000
+  },
+  {
+    "company_name": "Yandex",
+    "grade": "FrontendDeveloper",
+    "salary": 250000
+  },
+  {
+    "company_name": "Wildberries",
+    "grade": "LeadBackendDeveloper",
+    "salary": 600000
+  },
+  {
+    "company_name": "Skyeng",
+    "grade": "SeniorBackendEngineer(Golang)",
+    "salary": 450000
+  }
+]
